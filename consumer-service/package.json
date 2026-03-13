@@ -1,0 +1,20 @@
+{
+  "name": "consumer-service",
+  "version": "1.0.0",
+  "description": "Order Processing Consumer Service",
+  "main": "src/consumer.js",
+  "scripts": {
+    "start": "node src/consumer.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mysql2": "^3.6.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
